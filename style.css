@@ -1,0 +1,59 @@
+body {
+    font-family: 'Times New Roman';
+    background: linear-gradient(to right, #08142b, #4d0b4a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* 🌈 Multicolor Heading */
+.card h2 {
+    background: linear-gradient(90deg, #c3e031, #802f80, #0c1a96);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #3b3232;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #4d0b4a;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* 🎨 Updated Hover According to Theme */
+button:hover {
+    background: #08142b;
+}
+
+.result {
+    margin-top: 15px;
+}
